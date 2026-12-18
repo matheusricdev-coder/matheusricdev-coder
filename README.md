@@ -59,5 +59,5 @@ Uso **Claude Code / Cursor / Quodo** para acelerar refatorações, revisão de c
 ---
 
 ## 📫 Where to find me
-- **Email:** matheus.luiz@qinvapp.com
+- **Email:** matheusricdev@gmail.com
 - **WhatsApp:** +55 11 95195-7306
